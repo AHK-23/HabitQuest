@@ -1,0 +1,192 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@layer base {
+  :root {
+ 
+    --background: 50 100% 96%;
+    --foreground: 0 0% 5%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 5%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 5%;
+
+    --primary: 260 85% 55%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 45 100% 70%;
+    --secondary-foreground: 0 0% 5%;
+
+    --muted: 50 30% 90%;
+    --muted-foreground: 0 0% 40%;
+
+    --accent: 170 80% 45%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 85% 55%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 0 0% 10%;
+    --input: 0 0% 10%;
+    --ring: 260 85% 55%;
+
+    --radius: 0.75rem;
+
+    /* Gamification colors */
+    --streak: 25 100% 50%;
+    --streak-glow: 25 100% 60%;
+    --success: 145 75% 40%;
+    --success-glow: 145 75% 50%;
+    --xp: 270 85% 55%;
+    --xp-glow: 270 85% 65%;
+    --gold: 45 100% 50%;
+    --gold-glow: 45 100% 60%;
+    --level: 200 90% 50%;
+    --level-glow: 200 90% 60%;
+
+    /* Neo-brutal shadows */
+    --shadow-brutal: 4px 4px 0px hsl(0 0% 10%);
+    --shadow-brutal-sm: 2px 2px 0px hsl(0 0% 10%);
+    --shadow-brutal-lg: 6px 6px 0px hsl(0 0% 10%);
+    --shadow-brutal-hover: 6px 6px 0px hsl(0 0% 10%);
+    --shadow-brutal-active: 2px 2px 0px hsl(0 0% 10%);
+
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: 0 0% 5%;
+    --sidebar-primary: 260 85% 55%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 45 100% 70%;
+    --sidebar-accent-foreground: 0 0% 5%;
+    --sidebar-border: 0 0% 10%;
+    --sidebar-ring: 260 85% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+body {
+  @apply bg-background text-foreground font-sans antialiased;
+  font-family: 'DM Sans', system-ui, sans-serif;
+  overflow-x: hidden;
+}
+html,
+body {
+  overflow-x: hidden;
+}
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Space Grotesk', system-ui, sans-serif;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply rounded-xl border-2 border-border bg-card;
+    box-shadow: var(--shadow-brutal);
+  }
+
+  .glass-card:hover {
+    box-shadow: var(--shadow-brutal-hover);
+    transform: translate(-2px, -2px);
+  }
+
+  .glass-card:active {
+    box-shadow: var(--shadow-brutal-active);
+    transform: translate(2px, 2px);
+  }
+
+  .glow-primary {
+    box-shadow: var(--shadow-brutal);
+  }
+
+  .glow-accent {
+    box-shadow: var(--shadow-brutal);
+  }
+
+  .glow-streak {
+    box-shadow: var(--shadow-brutal);
+  }
+
+  .gradient-text {
+    @apply text-primary;
+    background-image: none;
+    -webkit-text-fill-color: unset;
+  }
+
+  .gradient-text-accent {
+    @apply text-accent;
+    background-image: none;
+    -webkit-text-fill-color: unset;
+  }
+
+  .gradient-text-streak {
+    @apply text-streak;
+    background-image: none;
+    -webkit-text-fill-color: unset;
+  }
+
+  .progress-bar {
+    @apply h-3 rounded-full bg-muted overflow-hidden border-2 border-border;
+  }
+
+  .progress-fill {
+    @apply h-full rounded-full transition-all duration-500 ease-out bg-xp;
+  }
+
+  .streak-badge {
+    @apply inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-sm font-bold border-2 border-border bg-streak text-foreground;
+    box-shadow: var(--shadow-brutal-sm);
+  }
+  .auth-card {
+  transform: none !important;
+}
+
+.auth-card:hover {
+  transform: none !important;
+  box-shadow: var(--shadow-brutal);
+}
+
+.auth-card:active {
+  transform: none !important;
+  box-shadow: var(--shadow-brutal);
+}
+}
+
+@layer utilities {
+  .animate-float {
+    animation: float 3s ease-in-out infinite;
+  }
+
+  .animate-pulse-glow {
+    animation: pulse-glow 2s ease-in-out infinite;
+  }
+
+  .animate-flame {
+    animation: flame 0.5s ease-in-out infinite alternate;
+  }
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+  }
+
+  @keyframes pulse-glow {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.7; }
+  }
+
+  @keyframes flame {
+    0% { transform: scale(1) rotate(-2deg); }
+    100% { transform: scale(1.1) rotate(2deg); }
+  }
+
+  .shimmer {
+    display: none;
+  }
+}

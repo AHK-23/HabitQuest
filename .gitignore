@@ -1,0 +1,85 @@
+# =========================
+# Frontend
+# =========================
+Frontend/node_modules/
+Frontend/dist/
+Frontend/.vite/
+
+Frontend/.env
+Frontend/.env.local
+Frontend/.env.production
+Frontend/.env.development.local
+Frontend/.env.test.local
+
+Frontend/frontend-tree.txt
+Frontend/structure.txt
+Frontend/bun.lockb
+
+# =========================
+# Backend / Laravel
+# =========================
+Backend/vendor/
+Backend/node_modules/
+
+Backend/.env
+Backend/.env.backup
+Backend/.env.production
+
+Backend/backend-tree.txt
+
+Backend/bootstrap/cache/*.php
+!Backend/bootstrap/cache/.gitignore
+
+Backend/storage/logs/*
+!Backend/storage/logs/.gitignore
+
+Backend/storage/framework/cache/*
+!Backend/storage/framework/cache/.gitignore
+
+Backend/storage/framework/sessions/*
+!Backend/storage/framework/sessions/.gitignore
+
+Backend/storage/framework/views/*
+!Backend/storage/framework/views/.gitignore
+
+Backend/database/database.sqlite
+
+Backend/public/storage
+
+# Uploaded files - exclude unless needed for demo
+Backend/storage/app/private/public/
+Backend/storage/app/public/badges/*
+Backend/storage/app/public/billboards/*
+Backend/storage/app/public/comments/*
+Backend/storage/app/public/community/*
+Backend/storage/app/public/coupons/*
+Backend/storage/app/public/posts/*
+Backend/storage/app/public/profile-avatars/*
+Backend/storage/app/public/profile-frames/*
+Backend/storage/app/public/store-items/*
+
+!Backend/storage/app/public/.gitignore
+!Backend/storage/app/public/.gitkeep
+!Backend/storage/app/public/badges/.gitkeep
+!Backend/storage/app/public/billboards/.gitkeep
+!Backend/storage/app/public/comments/.gitkeep
+!Backend/storage/app/public/community/.gitkeep
+!Backend/storage/app/public/coupons/.gitkeep
+!Backend/storage/app/public/posts/.gitkeep
+!Backend/storage/app/public/profile-avatars/.gitkeep
+!Backend/storage/app/public/profile-frames/.gitkeep
+!Backend/storage/app/public/store-items/.gitkeep
+
+# =========================
+# OS / IDE
+# =========================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*

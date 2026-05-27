@@ -1,0 +1,13 @@
+All password is "password"
+
+Super Admin 	-admin@habitquest.com
+
+Admin 	-active@habitquest.com
+
+User 	-active@habitquest.com
+	-banned@habitquest.com
+	-jack@habitquest.com
+	-muted@habitquest.com
+
+Moderator-creator@habitquest.com	
+
